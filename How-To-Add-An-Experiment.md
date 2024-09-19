@@ -35,6 +35,8 @@ Additionally, this will create a file
 
 For a list of linkers included in ELEVANT, see [Linkers](https://github.com/ad-freiburg/elevant/wiki/Linkers).
 
+You can also integrate your own linker into ELEVANT, see [Integrating a Linker](https://github.com/ad-freiburg/elevant/wiki/Integrating-a-Linker).
+
 ### Using a NIF API
 If you implemented a NIF API for your linker as is needed to evaluate a linker using GERBIL, you can use that same
  NIF API to link benchmark articles with ELEVANT. To do so, use the `-api` option of the `link_benchmark.py` script:
