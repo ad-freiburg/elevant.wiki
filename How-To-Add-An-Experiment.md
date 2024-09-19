@@ -20,9 +20,7 @@ The linking results will be written to
  `<adjusted_experiment_name>` is `<experiment_name>` in lowercase and characters other than `[a-z0-9-]` replaced by
  `_`.
 
-You can provide multiple benchmark names at once, e.g.
-
-    python3 link_benchmark.py "ReFinED (fine-tuned)" -l refined -b kore50 msnbc reuters-128
+You can provide multiple benchmark names at once, e.g `-b kore50 msnbc reuters-128` or even link all benchmarks in the `benchmarks` directory at once using `-b ALL`
 
 Properties specific to the selected linker such as confidence thresholds, model paths, API URLs etc. are read from the linker's
  config file at `configs/<linker_name>.config.json`.
