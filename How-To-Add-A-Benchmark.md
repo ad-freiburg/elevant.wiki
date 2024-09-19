@@ -1,4 +1,4 @@
-Several benchmarks are already included in ELEVANT, see [Benchmarks]().
+Several benchmarks are already included in ELEVANT, see [Benchmarks](https://github.com/ad-freiburg/elevant/wiki/Benchmarks).
 
 You can also easily add a new benchmark if you have a benchmark file that is in one of the following formats:
 
