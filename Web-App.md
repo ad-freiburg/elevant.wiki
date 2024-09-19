@@ -61,6 +61,7 @@ Similarly, the **benchmark name** displayed in the **Benchmark** column correspo
  part of the file name.
 
 Hover over the error category column headers for information on how the results in that column are being computed.
+The error categories are also described in more detail in [Evaluation Error Categories](https://github.com/ad-freiburg/elevant/wiki/Evaluation-Error-Categories).
 
 You can **delete an experiment** from the evaluation results table by deleting (or moving) all files that correspond
  to this experiment, i.e. in the `evaluation-results/<linker_name>/` directory all the files that start
