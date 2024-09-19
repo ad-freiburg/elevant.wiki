@@ -37,7 +37,7 @@ We designed the ELEVANT web app to be intuitive and self-explanatory. Neverthele
 
 #### The Evaluation Results Table
 
-![](https://github.com/ad-freiburg/elevant/tree/master/docs/img/evaluation_results_table.jpg)
+![](https://github.com/ad-freiburg/elevant/blob/master/docs/img/evaluation_results_table.jpg)
 
 The center piece of the evaluation results section is the evaluation results table. The other components in the
  evaluation results section give you control over what exactly is shown in this table.
@@ -71,7 +71,7 @@ In order to see the changes, you need to reload the web app (possibly disabling 
 
 #### Evaluation Mode
 
-![](https://github.com/ad-freiburg/elevant/tree/master/docs/img/evaluation_mode.jpg)
+![](https://github.com/ad-freiburg/elevant/blob/master/docs/img/evaluation_mode.jpg)
 
 Here you can specify whether unknown entities (also referred to as NIL entities) should just be ignored for the
  evaluation (this is equivalent to GERBIL's "inKB" mode) or whether they should be considered (equivalent to GERBIL's
@@ -85,7 +85,7 @@ In the latter case, an unknown entity in the ground truth for example must be li
 
 #### Result Categories
 
-![](https://github.com/ad-freiburg/elevant/tree/master/docs/img/result_categories.jpg)
+![](https://github.com/ad-freiburg/elevant/blob/master/docs/img/result_categories.jpg)
 
 The result category checkboxes let you control which columns are shown in the evaluation results table. Each checkbox
  corresponds to a (set of) columns in the evaluation results table.
@@ -93,13 +93,13 @@ You can show results for different mention types, fine-grained error categories 
 
 #### Group Table Rows
 
-![](https://github.com/ad-freiburg/elevant/tree/master/docs/img/group_table_rows.jpg)
+![](https://github.com/ad-freiburg/elevant/blob/master/docs/img/group_table_rows.jpg)
 
 This lets you control whether the rows in the evaluation results table are grouped by system or by benchmark.
 
 #### Filter Table Rows
 
-![](https://github.com/ad-freiburg/elevant/tree/master/docs/img/filter_table_rows.jpg)
+![](https://github.com/ad-freiburg/elevant/blob/master/docs/img/filter_table_rows.jpg)
 
 In the **Select Systems** dropdown menu, you can select the names of those systems for which you want to show results
  in the evaluation results table. You can do that by manually checking or unchecking systems, or by entering a
@@ -118,13 +118,13 @@ With the **Show deprecated** checkbox, you can show or hide experiments that con
 
 #### Copy Table
 
-![](https://github.com/ad-freiburg/elevant/tree/master/docs/img/copy_table.jpg)
+![](https://github.com/ad-freiburg/elevant/blob/master/docs/img/copy_table.jpg)
 
 When you click on the **Copy table** button, you can copy the currently displayed table either as TSV or as LaTeX.
 
 #### Create Graph From Table
 
-![](https://github.com/ad-freiburg/elevant/tree/master/docs/img/create_graph.jpg)
+![](https://github.com/ad-freiburg/elevant/blob/master/docs/img/create_graph.jpg)
 
 
 When you click on the **Create graph from table** button, you can select a table column for which a multi-line-graph
@@ -137,7 +137,7 @@ You can download the generated graph as PNG or as corresponding TSV file.
 #### The Linking Results Table
 The linking results table is the center piece of the linking results section.
 
-![](https://github.com/ad-freiburg/elevant/tree/master/docs/img/linking_results_table.jpg)
+![](https://github.com/ad-freiburg/elevant/blob/master/docs/img/linking_results_table.jpg)
 
 When a row in the evaluation results table is selected, the predictions from the corresponding system are shown in
  the linking results table over the benchmark text with the ground truth mentions from the corresponding benchmark.
@@ -145,7 +145,7 @@ When a row in the evaluation results table is selected, the predictions from the
  mention). For more information on the annotations and the color code, check the *annotation explanations* by
  hovering over the annotation explanation field in the web app.
 
-![](https://github.com/ad-freiburg/elevant/tree/master/docs/img/annotation_tooltip.jpg)
+![](https://github.com/ad-freiburg/elevant/blob/master/docs/img/annotation_tooltip.jpg)
 
 When hovering over an annotation in the linking results table, **tooltips** are shown for the predicted entity (or the
  ground truth mention or both). The tooltip shows the Wikidata label, the Wikidata QID (with a hyperlink to the
@@ -156,7 +156,7 @@ When hovering over an annotation in the linking results table, **tooltips** are 
 
 #### Compare Two Systems
 
-![](https://github.com/ad-freiburg/elevant/tree/master/docs/img/compare_two_systems.jpg)
+![](https://github.com/ad-freiburg/elevant/blob/master/docs/img/compare_two_systems.jpg)
 
 The **Compare two systems** checkbox lets you select two rows in the evaluation result table at the same time and
  compare their linking results side by side in the linking results table. Selected experiments must be over the same
@@ -164,7 +164,7 @@ The **Compare two systems** checkbox lets you select two rows in the evaluation 
  
 #### Select Article
 
-![](https://github.com/ad-freiburg/elevant/tree/master/docs/img/select_article.jpg)
+![](https://github.com/ad-freiburg/elevant/blob/master/docs/img/select_article.jpg)
 
 The **Select article** dropdown menu lets you select the benchmark article for which you want to inspect the linking
  results. Per default, all articles are shown at once. For benchmarks which include entire articles where only parts
@@ -173,13 +173,13 @@ The **Select article** dropdown menu lets you select the benchmark article for w
  annotated and evaluated paragraphs are displayed.
 
 #### Annotation explanations
-![](https://github.com/ad-freiburg/elevant/tree/master/docs/img/select_article.jpg)
+![](https://github.com/ad-freiburg/elevant/blob/master/docs/img/select_article.jpg)
 
 The **Annotation explanations** field when hovered shows explanations for the color coding in the linking results table.
 
 #### Show all / errors / avoided errors
 
-![](https://github.com/ad-freiburg/elevant/tree/master/docs/img/highlight_errors.jpg)
+![](https://github.com/ad-freiburg/elevant/blob/master/docs/img/highlight_errors.jpg)
 
 These radio buttons give you more control of which mentions are highlighted (in addition to selecting error category
  cells in the evaluation results table): **Show all**: Highlight all mentions that fall into the selected category.
