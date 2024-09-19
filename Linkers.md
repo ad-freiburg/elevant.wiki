@@ -1,4 +1,3 @@
-# List of Included Linkers
 The following linkers can be used directly with Elevant's `link_benchmark.py` script to generate linking results:
 * [ReFinED](#refined)
 * [REL](#rel)
