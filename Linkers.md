@@ -16,7 +16,7 @@ ReFinED is a fast end-to-end entity linker based on Transformers that is capable
 [ReFinED: An Efficient Zero-shot-capable Approach to End-to-End Entity Linking](https://arxiv.org/pdf/2207.04108v1.pdf).
 
 In ELEVANT, you can use the ReFinED linker with the `link_benchmark.py` script and the linker name `refined`.
- In the corresponding config file [configs/refined.config.json](../configs/refined.config.json) you can set the model
+ In the corresponding config file [configs/refined.config.json](https://github.com/ad-freiburg/elevant/tree/master/configs/refined.config.json) you can set the model
   name
  (e.g. `aida_model` for the fine-tuned model or `wikipedia_model` for the model trained on Wikipedia only) as well as
  the candidate set (`wikipedia` to restrict the candidate set to 6 million Wikidata entities that also have a
@@ -24,7 +24,7 @@ In ELEVANT, you can use the ReFinED linker with the `link_benchmark.py` script a
 
     python3 link_benchmark.py <experiment_name> -l refined -b <benchmark_name>
 
-The ReFinED linker class is implemented [here](../src/elevant/linkers/refined_linker.py).
+The ReFinED linker class is implemented [here](https://github.com/ad-freiburg/elevant/tree/master/src/elevant/linkers/refined_linker.py).
  
 ### REL
 REL (Radboud Entity Linker) is a modular linking system developed by van Hulst et al. and described in the 2020 paper 
@@ -41,7 +41,7 @@ Per default, REL uses Flair (Akbik et al., 2018) as NER component which is based
  dataset.
  
 In ELEVANT, you can use the REL linker with the `link_benchmark.py` script and the linker name `rel`.
- In the corresponding config file [configs/rel.config.json](../configs/rel.config.json), you can set the Wikipedia
+ In the corresponding config file [configs/rel.config.json](https://github.com/ad-freiburg/elevant/tree/master/configs/rel.config.json), you can set the Wikipedia
  version and NER model name (consult the REL GitHub page for information on the available options:
  [GitHub repo](https://github.com/informagi/REL)). When you first use the corresponding model, the necessary data
  will be automatically downloaded. Alternatively you can set `use_api` to `true` and set the `api_url` config
@@ -50,7 +50,7 @@ In ELEVANT, you can use the REL linker with the `link_benchmark.py` script and t
 
     python3 link_benchmark.py <experiment_name> -l rel -b <benchmark_name>
 
-The REL linker class is implemented [here](../src/elevant/linkers/rel_linker.py). REL predicts Wikipedia entity links.
+The REL linker class is implemented [here](https://github.com/ad-freiburg/elevant/tree/master/src/elevant/linkers/rel_linker.py). REL predicts Wikipedia entity links.
  We map the predicted Wikipedia entities to Wikidata using our mappings.
 
 ### GPT
@@ -58,19 +58,19 @@ GPT probably needs no introduction. **NOTE: You will need your own OpenAI API ke
  Using the OpenAI API is not free. See https://openai.com/pricing for information about the pricing.
 
 In ELEVANT, you can use GPT for entity linking with the `link_benchmark.py` script and the linker name `gpt`.
- In the corresponding config file [configs/gpt.config.json](../configs/gpt.config.json), you can set your OpenAI API key
+ In the corresponding config file [configs/gpt.config.json](https://github.com/ad-freiburg/elevant/tree/master/configs/gpt.config.json), you can set your OpenAI API key
  with the `openai_api_key` field. If this is not set, ELEVANT will try to retrieve the API key from the
  `OPENAI_API_KEY` environment variable.
  In the config, you can also set the model to be used. We recommend to use a model &gt;= `gpt-4`, since
  `gpt-3.5-turbo-1106` for example does not reliably produce the expected output format  especially for long benchmark
  texts. You can also set the model temperature as well as a seed for reproducible outputs there. If you set the
  `named_only` field to `true`, GPT will be prompted to only link named entities.
- See [here](../src/elevant/linkers/gpt_linker.py) for the exact prompt. You can adjust the prompt if you like but make sure you
+ See [here](https://github.com/ad-freiburg/elevant/tree/master/src/elevant/linkers/gpt_linker.py) for the exact prompt. You can adjust the prompt if you like but make sure you
  don't ask for a different output format, otherwise you will need to adjust the parser code in `parse_annotated_text()`.
 
     python3 link_benchmark.py <experiment_name> -l gpt -b <benchmark_name>
 
-The GPT linker class is implemented [here](../src/elevant/linkers/gpt_linker.py). GPT predicts Wikipedia entity names.
+The GPT linker class is implemented [here](https://github.com/ad-freiburg/elevant/tree/master/src/elevant/linkers/gpt_linker.py). GPT predicts Wikipedia entity names.
  We map the predicted Wikipedia entities to Wikidata using our mappings.
 
 ### TagMe
@@ -80,7 +80,7 @@ TagMe was introduced by Ferragina & Scaiella in the 2010 paper [TAGME: On-the-fl
  ](https://github.com/marcocor/tagme-python).
  
 In ELEVANT, you can use the TagMe linker with the `link_benchmark.py` script and the linker name `tagme`. In
- the corresponding config file [configs/tagme.config.json](../configs/tagme.config.json) you can additionally specify a
+ the corresponding config file [configs/tagme.config.json](https://github.com/ad-freiburg/elevant/tree/master/configs/tagme.config.json) you can additionally specify a
  score threshold. The threshold is a value between 0 and 1. Predicted entities with a score lower than the threshold
  will be discarded. Per default, the threshold is 0.2.
  **NOTE: You need a personal access token to access the TagMe API which ELEVANT uses.** The process is easy and is
@@ -89,7 +89,7 @@ In ELEVANT, you can use the TagMe linker with the `link_benchmark.py` script and
  
     python3 link_benchmark.py <experiment_name> -l tagme -b <benchmark_name>
 
-The TagMe linker class is implemented [here](../src/elevant/linkers/tagme_linker.py). TagMe predicts Wikipedia entity links.
+The TagMe linker class is implemented [here](https://github.com/ad-freiburg/elevant/tree/master/src/elevant/linkers/tagme_linker.py). TagMe predicts Wikipedia entity links.
  We map the predicted Wikipedia entities to Wikidata using our mappings.
 
 ### WAT
@@ -98,7 +98,7 @@ WAT is an entity linker based on the TagMe linker introduced by Piccinno & Ferra
  hosted at [d4science](https://sobigdata.d4science.org/web/tagme/wat-api).
  
 In ELEVANT, you can use the WAT linker with the `link_benchmark.py` script and the linker name `wat`. In
- the corresponding config file [configs/wat.config.json](../configs/wat.config.json) you can additionally specify a
+ the corresponding config file [configs/wat.config.json](https://github.com/ad-freiburg/elevant/tree/master/configs/wat.config.json) you can additionally specify a
  score threshold. The threshold is a value between 0 and 1. Predicted entities with a score lower than the threshold
  will be discarded. Per default, the threshold is 0.266.
  **NOTE: You need a personal access token to access the WAT API which ELEVANT uses.** The process is easy and is
@@ -107,7 +107,7 @@ In ELEVANT, you can use the WAT linker with the `link_benchmark.py` script and t
  
     python3 link_benchmark.py <experiment_name> -l wat -b <benchmark_name>
 
-The WAT linker class is implemented [here](../src/elevant/linkers/wat_linker.py). WAT predicts Wikipedia entity links.
+The WAT linker class is implemented [here](https://github.com/ad-freiburg/elevant/tree/master/src/elevant/linkers/wat_linker.py). WAT predicts Wikipedia entity links.
  We map the predicted Wikipedia entities to Wikidata using our mappings.
 
 ### DBpedia Spotlight
@@ -117,7 +117,7 @@ DBpedia Spotlight is a linking system developed by Daiber et al. and described i
 
 In ELEVANT, you can use the DBpedia linker with the `link_benchmark.py` script and the linker name
  `dbpedia-spotlight`. In the corresponding config file
- [configs/dbpedia-spotlight.config.json](../configs/dbpedia-spotlight.config.json) you can set the API
+ [configs/dbpedia-spotlight.config.json](https://github.com/ad-freiburg/elevant/tree/master/configs/dbpedia-spotlight.config.json) you can set the API
  URL - the official DBpedia Spotlight API URL per default, but you can also run the system yourself, e.g. using Docker
  as described in the [GitHub repo](https://github.com/dbpedia-spotlight/dbpedia-spotlight-model), and provide a custom
  API URL. You can also specify a confidence threshold, which is set to 0.35 per default.
@@ -125,7 +125,7 @@ In ELEVANT, you can use the DBpedia linker with the `link_benchmark.py` script a
     python3 link_benchmark.py <experiment_name> -l dbpedia-spotlight -b <benchmark_name>
 
 DBpedia predicts DBpedia entities which we map to Wikidata entities using our mappings. The DBpedia Spotlight linker
- class is implemented [here](../src/elevant/linkers/dbpedia_spotlight_linker.py).
+ class is implemented [here](https://github.com/ad-freiburg/elevant/tree/master/src/elevant/linkers/dbpedia_spotlight_linker.py).
 
 ### Babelfy
 Babelfy is a linking system developed by Moro et al. and described in the 2014 paper
@@ -137,14 +137,14 @@ In ELEVANT, you can use the Babelffy linker with the `link_benchmark.py` script 
 
 **NOTE: You need a personal API key to access the Babelfy API which ELEVANT uses.** The process is easy and is
  described at <http://babelfy.org/guide>. Once you have your API key, specify it in the config file
-[configs/babelfy.config.json](../configs/babelfy.config.json)
+[configs/babelfy.config.json](https://github.com/ad-freiburg/elevant/tree/master/configs/babelfy.config.json)
  under the key word `api_key`.
 
     python3 link_benchmark.py <experiment_name> -l babelfy -b <benchmark_name>
 
 Babelfy predicts DBpedia entities which we map to Wikidata entities using our mappings. Predictions that only have a
  BabelNet reference and no DBpedia reference are linked to NIL. The Babelfy linker class is implemented
- [here](../src/elevant/linkers/babelfy_linker.py).
+ [here](https://github.com/ad-freiburg/elevant/tree/master/src/elevant/linkers/babelfy_linker.py).
 
 ### Baseline
 ELEVANT comes with a simple baseline that performs Entity Recognition using the SpaCy NER component and that links
@@ -157,7 +157,7 @@ You can use the Baseline by providing the linker name `baseline` to the linking 
  
     python3 link_benchmark.py <experiment_name> -l baseline -b <benchmark_name>
 
-The Baseline linker class is implemented [here](../src/elevant/linkers/baseline_linker.py).
+The Baseline linker class is implemented [here](https://github.com/ad-freiburg/elevant/tree/master/src/elevant/linkers/baseline_linker.py).
        
 ### Oracle
 
@@ -167,4 +167,4 @@ You can also create oracle predictions (that is, predictions that correspond exa
 
     python3 link_benchmark.py <experiment_name> -l oracle -b <benchmark_name>
 
-The code for creating oracle predictions can be found [here](../src/elevant/linkers/oracle_linker.py)
+The code for creating oracle predictions can be found [here](https://github.com/ad-freiburg/elevant/tree/master/src/elevant/linkers/oracle_linker.py)
