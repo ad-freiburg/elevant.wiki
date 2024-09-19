@@ -1,4 +1,6 @@
-You can easily add a benchmark if you have a benchmark file that is in one of the following formats:
+Several benchmarks are already included in ELEVANT, see [Benchmarks]().
+
+You can also easily add a new benchmark if you have a benchmark file that is in one of the following formats:
 
 - [a very simple JSONL format](#simple-jsonl-format)
 - [NLP Interchange Format (NIF)](#nif)
