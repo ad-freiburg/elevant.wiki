@@ -1,4 +1,4 @@
-To run ELEVANT without using docker, follow the *RUN* commands in the [Dockerfile](../Dockerfile) up until
+To run ELEVANT without using docker, follow the *RUN* commands in the [Dockerfile](https://github.com/ad-freiburg/elevant/tree/master/Dockerfile) up until
 
     RUN python3 -m spacy download en_core_web_sm
 
