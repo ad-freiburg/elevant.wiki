@@ -30,3 +30,10 @@ make start_webapp
 
 You can then access the webapp at http://0.0.0.0:8000/ and inspect pre-computed linker results.
 Note that you do not have to download the mappings in step 4) in order to inspect these results, but you do need them to add your own experiments or benchmarks.
+
+## Further Reading
+
+* For instructions on how to set up ELEVANT without using Docker, see [Setup Without Docker](https://github.com/ad-freiburg/elevant/wiki/Setup-Without-Docker).
+* For a description of the mapping files used by ELEVANT, see [Mapping Files](https://github.com/ad-freiburg/elevant/wiki/Mapping-Files).
+* For instructions on how to generate the mapping files yourself, see [Generating Data](https://github.com/ad-freiburg/elevant/wiki/Generating-Data).
+
