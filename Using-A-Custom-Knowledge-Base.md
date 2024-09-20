@@ -45,7 +45,7 @@ Instead of downloading the data files using the `make download_all` command, per
     
     If you don't have your knowledge base in ttl format or can't use the script for other reasons, it is enough to
      create the three tsv files mentioned above yourself and move them to a directory
-     `<data_directory>/custom_mappings/`.
+     `<data_directory>/custom_mappings/`. A real world example for how to do this is given in [Using A Custom Knowledge Base Example](https://github.com/ad-freiburg/elevant/wiki/Using-A-Custom-Knowledge-Base-Example).
      
 3) To add a benchmark that links mentions to your custom knowledge base, run the `add_benchmark.py` script with the
  option `-c` (for **c**ustom KB). The supported benchmark formats for custom KB benchmarks are `nif` and `simple-jsonl`. E.g.
