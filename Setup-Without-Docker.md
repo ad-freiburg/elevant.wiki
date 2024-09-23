@@ -10,5 +10,5 @@ Finally, run
 
     export PYTHONPATH=$PYTHONPATH:src
 
-to add elevant's `src` directory to your python path in your current shell or add this command to your `.bashrc` file,
+to add ELEVANT's `src` directory to your python path in your current shell or add this command to your `.bashrc` file,
 to add it permanently.
