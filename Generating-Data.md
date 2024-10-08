@@ -1,4 +1,20 @@
 If you want to generate the data files which ELEVANT needs, instead of downloading them, follow the instructions below.
+Data generation has to be done only once unless you want to update the generated data files to a more recent Wikidata
+ or Wikipedia version.
+
+Note, that if you want to generate all data files yourself, you need to start the docker container with the following command instead of the shorter command given in the [Quick Start](https://github.com/ad-freiburg/elevant/wiki/A-Quick-Start) guide:
+
+```
+docker run -it -p 8000:8000 \
+    -v <data_directory>:/data \
+    -v $(pwd)/evaluation-results/:/home/evaluation-results \
+    -v $(pwd)/benchmarks/:/home/benchmarks \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -v $(pwd)/wikidata-types/:/home/wikidata-types \
+    -e WIKIDATA_TYPES_PATH=$(pwd) elevant
+```
+Mounting the docker socket is necessary in order to be able to start a [QLever](https://github.com/ad-freiburg/qlever) Docker container as a sibling instead of a child of the ELEVANT Docker container. 
+
 
 If, for some reason, you don't want to run the data generation within the docker container, make sure to set the
  `DATA_DIR` variable in the Makefile to your `<data_directory>`. In the docker container, `DATA_DIR` is automatically
@@ -6,10 +22,6 @@ If, for some reason, you don't want to run the data generation within the docker
 
 **NOTE: The following steps will overwrite existing Wikidata and Wikipedia mappings in your `<data_directory>` so make
  sure this is what you want to do.**
-
-Data generation has to be done only once unless you want to update the generated data files to a more recent Wikidata
- or Wikipedia version.
-
 
 ## Generate Wikidata Mappings
 
@@ -23,7 +35,7 @@ This will use the Wikidata SPARQL endpoint defined in the Makefile variable `WIK
  files from the downloaded Wikidata mappings which are only needed if you want to use coreference resolution in
  addition to entity linking.
 
-See [Wikidata Mappings](Mapping-Files#wikidata-mappings) for a description of files generated in this step.
+See [Wikidata Mappings](https://github.com/ad-freiburg/elevant/wiki/Mapping-Files#wikidata-mappings) for a description of files generated in this step.
 
 ## Generate Wikipedia Mappings
 
@@ -35,31 +47,27 @@ This will download and extract the most recent Wikipedia dump, split it into tra
  generate the Wikipedia mappings. NOTE: This step needs the Wikidata mappings, so make sure you build or download them
  before.
 
-See [Wikipedia Mappings](Mapping-Files#wikipedia-mappings) for a description of files generated in this step.
+See [Wikipedia Mappings](https://github.com/ad-freiburg/elevant/wiki/Mapping-Files#wikipedia-mappings) for a description of files generated in this step.
 
 
 ## Generate Entity-Type Mapping
 
-To generate the entity-type mapping, do the following **outside the docker container**: First make sure the `DATA_DIR`
- variable in your `Makefile` points to your `<data_directory>`. Then run
+To generate the entity-type mapping, run
 
     make generate_entity_types_mapping
 
-This will run the steps described in detail in `wikidata-types/README.md`. Roughly, it clones the QLever code from
- Github and builds the QLever docker image if no such image exists on the machine already. It then builds a QLever
+This will run the steps described in detail in `wikidata-types/README.md`. Roughly, it pulls the QLever docker image
+ from DockerHub, builds a QLever
  index with corrections from `wikidata-types/corrections.txt` and issues a query for all Wikidata entities and all
  their types from a given whitelist of types (`wikidata-types/types.txt`). The resulting file is moved to
  `<data_directory>/wikidata-mappings/entity-types.tsv` . The file is then transformed to a Python dbm database
- `<data_directory>/wikidata-mappings/qid_to_whitelist_types.db` which can take several hours (Note: if the
- tranformation to a dbm database yields errors when running it outside the docker container due to missing
- dependencies, you can also run this particular step inside the docker container).
+ `<data_directory>/wikidata-mappings/qid_to_whitelist_types.db` which can take several hours.
 
 Building the entity-types mapping requires about 25 GB of RAM and 100 GB of disk space and assumes that there is a
  running QLever instance for Wikidata under the URL specified by the variable `API_WIKIDATA` in
  `wikidata-types/Makefile` (by default, this is set to https://qlever.cs.uni-freiburg.de/api/wikidata).
 
-See [Entity-Type Mapping](Mapping-Files#entity-type-mapping) for a description of the file generated in this
- step.
+See [Entity-Type Mapping](https://github.com/ad-freiburg/elevant/wiki/Mapping-Files#entity-type-mapping) for a description of the file generated in this step.
 
 ## Cleanup
 
