@@ -2,9 +2,7 @@ To run ELEVANT without using docker, follow the *RUN* commands in the [Dockerfil
 
     RUN python3 -m spacy download en_core_web_sm
 
-Then set the `DATA_DIR` variable in the Makefile to the directory in which you want to store the ELEVANT data files.
-
-In `src/elevant/settings.py` add your data directory to the `_DATA_DIRECTORIES` list.
+Then set the `DATA_DIR` variable in the Makefile to the directory in which you want to store the ELEVANT data files and do the same for the `data_directory` field in the file `config/elevant.config.json`.
 
 Finally, run
 
