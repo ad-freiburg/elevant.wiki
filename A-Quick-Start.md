@@ -18,7 +18,7 @@ docker build -t elevant .
 docker run -it -p 8000:8000 -v $(pwd)/data/:/data -v $(pwd)/evaluation-results/:/home/evaluation-results -v $(pwd)/benchmarks/:/home/benchmarks elevant
 ```
 
-4. Within the docker container, download the necessary data (~15GB, compressed):
+4. Within the docker container, download the necessary data (~10GB compressed, ~28GB uncompressed):
 ```
 make download_all
 ```
