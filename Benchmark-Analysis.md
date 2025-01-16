@@ -10,6 +10,9 @@ To create statistics for a benchmark, run the following command:
 python3 scripts/analyze_benchmark.py -b <benchmark_name>
 ```
 
-where <benchmark_name> is the ELEVANT name of the benchmark, e.g., kore50.
+where <benchmark_name> is the ELEVANT name of the benchmark, e.g., `kore50`.
+The computed statistics are written to `benchmarks/<benchmark_name>.benchmark_statistics.jsonl` and read by the evaluation web app.
 You can create statistics for all benchmarks listed in the `benchmarks` directory at once by using `ALL` as benchmark name.
+
+
 
