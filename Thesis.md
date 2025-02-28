@@ -16,7 +16,7 @@ ORDER BY DESC(?num_person)
 ```
 [Run this query](https://qlever.cs.uni-freiburg.de/wikidata/xR4Rqr?exec=true)
 
-### Entities with label _Beethoven_
+### Entities labeled _Beethoven_
 
 ```sparql
 PREFIX wd: <http://www.wikidata.org/entity/>
@@ -30,7 +30,7 @@ SELECT ?item  ?item_label WHERE {
 ```
 [Run this query](https://qlever.cs.uni-freiburg.de/wikidata/EF0hJE?exec=true)
 
-### Entities with label _Symphony No. 9_
+### Entities labeled _Symphony No. 9_
 ```sparql
 PREFIX wd: <http://www.wikidata.org/entity/>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
