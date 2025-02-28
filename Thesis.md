@@ -54,7 +54,8 @@ SELECT * WHERE {
 ```
 [Run this query](https://qlever.cs.uni-freiburg.de/wikidata/1YosRp?exec=true)
 
-### Humans and fictional characters with multi-word names
+### Multi-word names
+Humans and fictional characters whose name consists of multiple words
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX wd: <http://www.wikidata.org/entity/>
