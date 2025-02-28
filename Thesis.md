@@ -43,7 +43,7 @@ SELECT ?item  ?item_label WHERE {
 ```
 [Run this query](https://qlever.cs.uni-freiburg.de/wikidata/XmDYlU?exec=true)
 
-### Question Answering example query
+### QA example query
 ```sparql
 PREFIX wd: <http://www.wikidata.org/entity/>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
