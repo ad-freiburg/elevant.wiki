@@ -20,12 +20,12 @@ docker run -it -p 8000:8000 -v $(pwd)/data/:/data -v $(pwd)/evaluation-results/:
 
 4. Within the docker container, download the necessary data (~10GB compressed, ~28GB uncompressed):
 ```
-make download_all
+make download-all
 ```
 
 5. Start the web app:
 ```
-make start_webapp
+make start-webapp
 ```
 
 You can then access the webapp at http://0.0.0.0:8000/ and inspect pre-computed linker results.
