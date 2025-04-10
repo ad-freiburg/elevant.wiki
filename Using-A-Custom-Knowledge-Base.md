@@ -23,7 +23,7 @@ Instead of downloading the data files using the `make download-all` command, per
     Per default, the predicate used to extract the entity name is `http://www.w3.org/2004/02/skos/core#prefLabel` and
      the default predicate used to extract the entity type is `http://www.w3.org/2000/01/rdf-schema#subClassOf`.
     
-    This will create three tsv files in `<data_directory>/custom_mappings/`:
+    This will create three tsv files in `<data_directory>/custom-mappings/`:
     - `entity_to_name.tsv` where the first column contains the entity URI and the second column contains the entity
      name, e.g.
      
