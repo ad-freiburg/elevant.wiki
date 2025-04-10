@@ -97,5 +97,5 @@ Performing the steps above is essentially already enough to use the custom KB in
  looking at entities in the KB as nodes and adding directed edges between entities and their types, we would first
  determine the root type by getting the node with incoming but no outgoing edges. This is typically a type like
  "entity" or in case of the CTD Diseases KB "disease". Then the whitelist types are the nodes that are direct
- neighbors of this root type. Write the selected whitelist types to the file `<data_directory>/custom_mappings/whitelist_types.tsv`.
+ neighbors of this root type. Write the selected whitelist types to the file `<data_directory>/custom-mappings/whitelist_types.tsv`.
  Each line should contain the type URI and the type name. Finally, copy the `whitelist_types.tsv` file to the `small-data-files` directory.
