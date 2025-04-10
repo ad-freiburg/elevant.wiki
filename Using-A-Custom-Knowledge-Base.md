@@ -4,7 +4,7 @@ This section explains the steps you need to take if you want to use ELEVANT to e
 Note that some features are not available when using a custom knowledge base. E.g. some error categories like metonyms,
  demonyms (which might not even make sense for your knowledge base) and rare errors can not be evaluated separately.
  
-Instead of downloading the data files using the `make download_all` command, perform the following steps
+Instead of downloading the data files using the `make download-all` command, perform the following steps
  within the docker container to setup ELEVANT for your custom KB:
  
 1) Remove all subdirectories in `evaluation-results/` and all contents of the `benchmarks/` directory:
@@ -45,7 +45,7 @@ Instead of downloading the data files using the `make download_all` command, per
     
     If you don't have your knowledge base in ttl format or can't use the script for other reasons, it is enough to
      create the three tsv files mentioned above yourself and move them to a directory
-     `<data_directory>/custom_mappings/`. A real world example for how to do this is given in [Using A Custom Knowledge Base Example](https://github.com/ad-freiburg/elevant/wiki/Using-A-Custom-Knowledge-Base-Example).
+     `<data_directory>/custom-mappings/`. A real world example for how to do this is given in [Using A Custom Knowledge Base Example](https://github.com/ad-freiburg/elevant/wiki/Using-A-Custom-Knowledge-Base-Example).
      
 3) To add a benchmark that links mentions to your custom knowledge base, run the `add_benchmark.py` script with the
  option `-c` (for **c**ustom KB). The supported benchmark formats for custom KB benchmarks are `nif` and `simple-jsonl`. E.g.
@@ -71,8 +71,8 @@ Instead of downloading the data files using the `make download_all` command, per
 
 6) Before you start the web app for the first time, in the `evaluation-webapp` directory run
 
-       ln -s <data-directory>/custom_mappings/whitelist_types.tsv whitelist_types.tsv
+       ln -s <data-directory>/custom-mappings/whitelist_types.tsv whitelist_types.tsv
 
 7) You can then start the web app and inspect your linking results at <http://0.0.0.0:8000/> with
 
-       make start_webapp
+       make start-webapp
