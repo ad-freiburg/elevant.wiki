@@ -107,10 +107,10 @@ The following files are generated in `<data_directory>/wikipedia-articles/` when
  `make generate-wikipedia-mappings` (but are not downloaded when running `make download-wikipedia-mappings`):
 
 * **`enwiki-latest-pages-articles-multistream.xml.bz2`**: The latest dump of the English Wikipedia. This file can
- also be created individually by running `make download_wiki`.
+ also be created individually by running `make download-wiki`.
 * **`enwiki-latest-extracted.jsonl`**: The extracted version of the latest Wikipedia dump. The extracted version
  contains only articles. Other pages like redirect pages are filtered out. This file can also be created
- individually by running `make extract_wiki`.
+ individually by running `make extract-wiki`.
 
 The following files are generated in `<data_directory>/article-splits/wikipedia/` when running
  `make generate-wikipedia-mappings` (but are not downloaded when running `make download-wikipedia-mappings`):
