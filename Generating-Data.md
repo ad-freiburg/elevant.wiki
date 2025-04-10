@@ -27,7 +27,7 @@ If, for some reason, you don't want to run the data generation within the docker
 
 To generate the Wikidata mappings run
 
-    make generate_wikidata_mappings
+    make generate-wikidata-mappings
     
 This will use the Wikidata SPARQL endpoint defined in the Makefile variable `WIKIDATA_SPARQL_ENDPOINT` and download
  the Wikidata mappings. It will then generate Python dbm databases from the Wikidata mappings for fast
@@ -41,7 +41,7 @@ See [Wikidata Mappings](https://github.com/ad-freiburg/elevant/wiki/Mapping-File
 
 To generate the Wikipedia mappings run
 
-    make generate_wikipedia_mappings
+    make generate-wikipedia-mappings
 
 This will download and extract the most recent Wikipedia dump, split it into training, development and test files and
  generate the Wikipedia mappings. NOTE: This step needs the Wikidata mappings, so make sure you build or download them
@@ -54,7 +54,7 @@ See [Wikipedia Mappings](https://github.com/ad-freiburg/elevant/wiki/Mapping-Fil
 
 To generate the entity-type mapping, run
 
-    make generate_entity_types_mapping
+    make generate-entity-types-mapping
 
 This will run the steps described in detail in `wikidata-types/README.md`. Roughly, it pulls the QLever docker image
  from DockerHub, builds a QLever
