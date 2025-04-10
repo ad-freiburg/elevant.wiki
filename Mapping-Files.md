@@ -1,6 +1,6 @@
 ## Wikidata Mappings
-The following files are generated in `<data_directory>/wikidata_mappings/` when running
-`make generate_wikidata_mappings` or downloaded when running `make download_wikidata_mappings` or `make download_all`:
+The following files are generated in `<data_directory>/wikidata-mappings/` when running
+`make generate-wikidata-mappings` or downloaded when running `make download-wikidata-mappings` or `make download-all`:
 
 * **`qid_to_demonym.tsv`**: QID and corresponding demonym for all demonyms in Wikidata. Example entry:
         
@@ -103,8 +103,8 @@ In total, the Wikidata mapping files require about 30GB of disk space (this can 
  
  
 ## Wikipedia Mappings
-The following files are generated in `<data_directory>/wikipedia_dump_files/` when running
- `make generate_wikipedia_mappings` (but are not downloaded when running `make download_wikipedia_mappings`):
+The following files are generated in `<data_directory>/wikipedia-articles/` when running
+ `make generate-wikipedia-mappings` (but are not downloaded when running `make download-wikipedia-mappings`):
 
 * **`enwiki-latest-pages-articles-multistream.xml.bz2`**: The latest dump of the English Wikipedia. This file can
  also be created individually by running `make download_wiki`.
@@ -112,16 +112,16 @@ The following files are generated in `<data_directory>/wikipedia_dump_files/` wh
  contains only articles. Other pages like redirect pages are filtered out. This file can also be created
  individually by running `make extract_wiki`.
 
-The following files are generated in `<data_directory>/articles/wikipedia/` when running
- `make generate_wikipedia_mappings` (but are not downloaded when running `make download_wikipedia_mappings`):
+The following files are generated in `<data_directory>/article-splits/wikipedia/` when running
+ `make generate-wikipedia-mappings` (but are not downloaded when running `make download-wikipedia-mappings`):
 * **`training.jsonl`**: Training split of the extracted Wikipedia dump.
 * **`development.jsonl`**: Development split of the extracted Wikipedia dump.
 * **`test.jsonl`**: Test split of the extracted Wikipedia dump.
 
-These three files can also be created individually by running `make split_wiki`.
+These three files can also be created individually by running `make split-wiki`.
 
-The following files are generated in `<data_directory>/wikipedia_mappings/` when running
- `make generate_wikipedia_mappings` or downloaded when running `make download_wikipedia_mappings` or `make download_all`:
+The following files are generated in `<data_directory>/wikipedia-mappings/` when running
+ `make generate-wikipedia-mappings` or downloaded when running `make download-wikipedia-mappings` or `make download-all`:
 * **`akronyms.pkl`**: Pickled Python dictionary that maps akronyms to sets of corresponding Wikipedia titles.
  Akronyms are extracted from Wikipedia hyperlinks that are followed by uppercase letters in brackets. E.g.
  "[Baranov_Central Institute of Aviation Motor Development](https://en.wikipedia.org/wiki/Central_Institute_of_Aviation_Motors) (CIAM)"
@@ -178,8 +178,8 @@ The following files are generated in `<data_directory>/wikipedia_mappings/` when
 
 * **`qid_to_wikipedia_abstract.tsv`**: QID, Wikipedia title and Wikipedia abstract for each article in the Wikipedia
  dump. Abstracts are defined as the text in the first section of an article (which can include several paragraphs
- separated by `\n\n`). The files `<data_directory>/wikipedia_mappings/link_redirects.pkl` and
- `<data_directory>/wikidata_mappings/qid_to_wikipedia_url.tsv` are needed to create this file. Example entry:
+ separated by `\n\n`). The files `<data_directory>/wikipedia-mappings/link_redirects.pkl` and
+ `<data_directory>/wikidata-mappings/qid_to_wikipedia_url.tsv` are needed to create this file. Example entry:
 
       Q6199	Anarchism	Anarchism is a political philosophy and movement that is sceptical of authority [...]
 
@@ -189,7 +189,7 @@ In total, the Wikipedia mapping files require about 5GB of disk space (this can 
 ## Entity-Type Mapping
 
 The following file is generated in `<data_directory>/wikidata-mappings/` when running `make
- generate_entity_types_mapping` or downloaded when running `make download_entity_types_mapping` or `make download_all`:
+ generate-entity-types-mapping` or downloaded when running `make download-entity-types-mapping` or `make download-all`:
 * **`entity-types.tsv`**: QID and corresponding whitelist type for all entities in Wikidata. *This file will be
  removed if you run the `make cleanup` command, since it has been transformed into a database for faster retrieval.*
  Example entry:
