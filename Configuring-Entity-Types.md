@@ -1,12 +1,12 @@
 For the per-type evaluation, we categorize entities into a set of Wikidata whitelist types. An entity can potentially
  have more than one whitelist type. These whitelist types are defined in `small-data-files/whitelist_types.tsv`. The
- file `<data_directory>/wikidata_mappings/qid_to_whitelist_types.db` contains a database that maps Wikidata entity
+ file `<data_directory>/wikidata-mappings/qid_to_whitelist_types.db` contains a database that maps Wikidata entity
  QIDs to their whitelist type QID.
  Since the Wikidata type hierarchy contains many inconsistencies, and instance-of and subclass-of
  relations are subject to constant change, we build our type mapping from a corrected version of Wikidata. For these
  corrections, we add and remove certain instance-of and subclass-of relations. These corrections are defined in
  `small-data-files/type_corrections.txt`. We provide a download link for the entity-types mapping with our default
- whitelist types and corrections (automatically downloaded when running `make download_all` or `make download_entity_types_mapping`). You can however also build the file yourself and define
+ whitelist types and corrections (automatically downloaded when running `make download-all` or `make download-entity-types-mapping`). You can however also build the file yourself and define
  your own set of whitelist types and type corrections. For this, execute the following steps:
 1) Adjust the whitelist types and corrections in the `small-data-files/whitelist_types.tsv` and
  `small-data-files/type_corrections.txt` files
@@ -35,7 +35,7 @@ In order for the newly configured types to take effect, you need to execute 2 mo
 
 2) Re-evaluate your linking results using the Makefile by running
  
-       make evaluate_linking_results
+       make evaluate-linking-results
        
     This will evaluate all your linking results in `EVALUATION_RESULTS_DIR` (default is `evaluation-results/`) over the
     updated benchmarks.
